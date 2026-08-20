@@ -16,23 +16,27 @@ cd lector-gemini-rss
 ## Cómo lo hice en Linux
 
 Crear carpeta 
+
 ```
 mkdir ~/lector-gemini-rss
 cd ~/lector-gemini-rss
 ```
 
 Crear y activar el entorno virtual
+
 ```
 python3 -m venv venv
 source venv/bin/activate
 ```
 
 Instalar el SDK oficial actualizado de Google GenAI
+
 ```
 pip install google-genai
 ```
 
 Ve a [aistudio.google.com](http://aistudio.google.com), genera una nueva API Key y la guardas en tu entorno:
+
 ```
 export GEMINI_API_KEY=<TU_API_KEY_AQUI>
 ```
