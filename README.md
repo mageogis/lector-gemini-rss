@@ -12,6 +12,7 @@ Es un sistema que automatiza el resumen de feeds RSS utilizando la API de Gemini
 ```bash
 git clone [https://github.com/mageogis/lector-gemini-rss.git](https://github.com/mageogis/lector-gemini-rss.git)
 cd lector-gemini-rss
+```
 
 ## Cómo lo hice en Linux
 
